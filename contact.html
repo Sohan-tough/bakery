@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Delicious Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-shell header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">D</span><span>Delicious</span></a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+      <nav class="site-nav" data-nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="shop.html">Shop</a>
+        <a href="testimonials.html">Reviews</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-shell">
+    <section class="page-hero">
+      <div class="hero-card">
+        <span class="eyebrow">Contact Us</span>
+        <h1>Reserve cakes, ask about catering, or plan your first visit.</h1>
+        <p>This contact page includes a lightweight form interaction in plain JavaScript so the site feels polished without needing a backend.</p>
+      </div>
+      <div class="visual-card">
+        <div class="page-scene"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="contact-grid">
+        <article class="contact-card">
+          <span class="tag">Send a message</span>
+          <h3>We reply quickly during bakery hours.</h3>
+          <form class="contact-form" data-contact-form>
+            <input type="text" name="name" placeholder="Your name" required>
+            <input type="email" name="email" placeholder="Email address" required>
+            <textarea name="message" placeholder="Tell us what you'd like to order or ask about" required></textarea>
+            <button class="button" type="submit">Send Inquiry</button>
+          </form>
+          <div class="notice" data-form-notice>Thanks! Your message has been noted.</div>
+        </article>
+        <article class="contact-card">
+          <span class="tag">Visit info</span>
+          <h3>Delicious Bakery</h3>
+          <p>24 Oven Street<br>Sweet Market District<br>Open every day</p>
+          <div class="hours">
+            <div><span>Monday - Friday</span><span>7 AM - 8 PM</span></div>
+            <div><span>Saturday</span><span>8 AM - 9 PM</span></div>
+            <div><span>Sunday</span><span>8 AM - 6 PM</span></div>
+          </div>
+        </article>
+        <article class="contact-card">
+          <span class="tag">Reach out</span>
+          <h3>Quick details</h3>
+          <p>Email: hello@deliciousbakery.com</p>
+          <p>Phone: +1 (555) 014-2210</p>
+          <p>Custom cakes: 48-hour notice recommended</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-shell">
+      <div class="footer-note">Built as a clean static bakery website using HTML, CSS, and JavaScript only.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
